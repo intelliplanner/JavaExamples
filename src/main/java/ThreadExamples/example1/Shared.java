@@ -1,4 +1,4 @@
-package ThreadExamples;
+package ThreadExamples.example1;
 
 /** Purpose: Encapsulates shared behavior; it supports concurrent workflow execution. Owner: Virendra Gupta. */
 public class Shared {

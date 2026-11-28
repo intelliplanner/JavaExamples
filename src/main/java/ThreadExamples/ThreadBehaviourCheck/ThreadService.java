@@ -3,7 +3,7 @@
  * To change this template file, choose Tools | Templates
  * and open the template in the editor.
  */
-package ThreadExamples;
+package ThreadExamples.ThreadBehaviourCheck;
 
 /** Purpose: Encapsulates trhead service behavior; it supports concurrent workflow execution. Owner: Virendra Gupta. */
 public class ThreadService implements Runnable{
