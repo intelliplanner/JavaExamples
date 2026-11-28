@@ -7,12 +7,12 @@ package ThreadExamples;
 
 /** Purpose: Encapsulates thread exam1 behavior; it supports concurrent workflow execution. Owner: Virendra Gupta. */
 public class ThreadExam1{
-    TrheadService th = null;
+    ThreadService th = null;
     
     /** Purpose: Performs the test operation. */
     void test(){
         if(th == null){
-            th = new TrheadService();
+            th = new ThreadService();
             th.setHandler(new ClassInterface() {
 
                 @Override

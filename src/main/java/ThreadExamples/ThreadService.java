@@ -6,7 +6,7 @@
 package ThreadExamples;
 
 /** Purpose: Encapsulates trhead service behavior; it supports concurrent workflow execution. Owner: Virendra Gupta. */
-public class TrheadService implements Runnable{ 
+public class ThreadService implements Runnable{
     ClassInterface handler = null;
     boolean isRunning = false;
     Thread mThread = null;
@@ -14,7 +14,7 @@ public class TrheadService implements Runnable{
     private long refreshRate = 5000;
     
     /** Purpose: Creates a trhead service instance. */
-    TrheadService() {
+    ThreadService() {
         
     }
 

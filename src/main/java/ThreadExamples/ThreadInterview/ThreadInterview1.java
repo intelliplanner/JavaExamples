@@ -1,4 +1,4 @@
-package ThreadInterview;
+package ThreadExamples.ThreadInterview;
 
 /** Purpose: Encapsulates print sequence behavior; it supports concurrent workflow execution. Owner: Virendra Gupta. */
 class PrintSequence implements Runnable {

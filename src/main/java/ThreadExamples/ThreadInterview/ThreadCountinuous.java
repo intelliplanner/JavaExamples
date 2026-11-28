@@ -1,4 +1,4 @@
-package ThreadInterview;
+package ThreadExamples.ThreadInterview;
 
 /** Purpose: Encapsulates thread countinuous behavior; it supports concurrent workflow execution. Owner: Virendra Gupta. */
 public class ThreadCountinuous implements Runnable {
