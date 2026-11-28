@@ -3,7 +3,7 @@
  * To change this template file, choose Tools | Templates
  * and open the template in the editor.
  */
-package javaNewFetures;
+package main.java.Java8;
 
 /** Purpose: Encapsulates for each behavior; it supports the represented example workflow. Owner: Virendra Gupta. */
 public class ForEach {

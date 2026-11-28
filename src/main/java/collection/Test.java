@@ -44,7 +44,7 @@ public class Test {
 		ob.setAge(11);
 		JSONObject jsonObj = new JSONObject();
 		try {
-			jsonObj.append("age", ob);
+			jsonObj.put("age", ob);
 			//System.out.println(jsonObj.get);
 		} catch (JSONException e) {
 			// TODO Auto-generated catch block

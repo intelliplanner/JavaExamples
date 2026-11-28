@@ -127,12 +127,9 @@
 			<version>4.4</version>
 			<scope>test</scope>
 		</dependency>
-
-
-
 	</dependencies>
 	<build>
-		<sourceDirectory>src</sourceDirectory>
+		<sourceDirectory>src/main/java</sourceDirectory>
 		<resources>
 			<resource>
 				<directory>src</directory>
