@@ -8,12 +8,12 @@ public class Mainclass {
 //		Employee e2=new Employee("virendra");
 		Employee e2=new Employee("virendra");
 		Employee e3 = e1;
-		System.out.println(e1==e2);
+		System.out.println(e1==e2); // compare hashcode
 		System.out.println(e1.equals(e2));
 
-		System.out.println(e1==e3);
+		System.out.println(e1==e3); // compare hashcode
 		System.out.println(e1.equals(e3));
-//		
+
 //		try{
 //			int i = 100/0;
 //		}finally {

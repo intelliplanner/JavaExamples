@@ -4,7 +4,7 @@ package functionInterFace;
 public class FunctionalExample2 {
 
 		public static void main(String[] args) {
-		FunctionInter f1 = new FunctionInter() {
+		functionInterFace.FunctionInter f1 = new functionInterFace.FunctionInter() {
 
 			@Override
 			
@@ -17,7 +17,7 @@ public class FunctionalExample2 {
 
 		System.out.println("============================================");
 
-		FunctionInter f2 = () -> {
+		functionInterFace.FunctionInter f2 = () -> {
 			System.out.println("2. Functional Interface Call");
 		};
 
